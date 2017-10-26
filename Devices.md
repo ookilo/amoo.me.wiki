@@ -96,6 +96,7 @@
 | Leopold 660c 한글 블랙            | 2013-08-15 ~ | Office |
 | 로지텍 m660                       | 2013-08-15 ~ | Office |
 | (주)현산정보 ANAPA PRo Wireless NT | 2016-01-04 ~ | Office |
+| 로지텍 M720                       | 2017-10-26 ~ | Office |
 | 로지텍 MX MASTER 2S               | 2017-08-22 ~ | Home   |
 
 #### Etc
