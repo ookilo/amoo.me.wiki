@@ -13,9 +13,10 @@
 #### Entertainment
 | Model                            | Duration     |
 | -------------------------------- | -------------|
-| PlayStation 3 Slim 120G 차콜블랙   | 2010-06-11 ~ |
 | PlayStation Portable 2000 silver | 2008-03-10 ~ |
+| PlayStation 3 Slim 120G 차콜블랙   | 2010-06-11 ~ |
 | XBOX ONE 500GB 블랙               | 2016-10-08 ~ |
+| PlayStation 4 PRO 1TB 블랙        | 2017-11-02 ~ |
 
 #### Camera
 | Model          | Duration                | Etc        |
